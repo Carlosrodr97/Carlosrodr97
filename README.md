@@ -46,14 +46,6 @@ Desarrollador Web apasionado por crear experiencias digitales modernas, eficient
 
 ---
 
-### 📂 Proyectos Destacados <!-- -->
-
-* **🌤️ Sky Blue Weather** - Aplicación web interactiva para consultar el clima de cualquier ciudad de España utilizando la API de AEMET. Desarrollada con **Astro** y **React**.
-* **⚽ Futsal24DH** - Plataforma para torneos de fútbol sala con actualización en tiempo real de resultados y clasificaciones. Construida utilizando **Astro, Tailwind, Node, PostgreSQL y React**.
-* **📜 Menú de Restaurante** - Una interfaz limpia y dinámica que permite a los clientes visualizar la carta de un restaurante de manera intuitiva. Desarrollada con **Astro** y **TailwindCSS**.
-
----
-
 ### 📊 Mis Estadísticas de GitHub
 
 <p align="center">
