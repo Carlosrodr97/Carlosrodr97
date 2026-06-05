@@ -49,9 +49,9 @@ Desarrollador Web apasionado por crear experiencias digitales modernas, eficient
 ### 📊 Mis Estadísticas de GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO_DE_GITHUB&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estadísticas de GitHub" / >
+  <img src="https://github-readme-stats.vercel.app/api?username=Carlosrodr97&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estadísticas de GitHub" / >
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO_DE_GITHUB&layout=compact&theme=radical" alt="Lenguajes más usados" / >
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Carlosrodr97&layout=compact&theme=radical" alt="Lenguajes más usados" / >
 </p>
 
 ---
