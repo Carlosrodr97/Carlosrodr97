@@ -10,7 +10,7 @@ Desarrollador Web apasionado por crear experiencias digitales modernas, eficient
 
 - 💻 **Rol Actual:** Desarrollador Web en Toscano Línea Electrónica S.L.
 - ⚡ **Especialidad:** Creación de aplicaciones e interfaces web utilizando las últimas tecnologías del ecosistema JavaScript.
-- 🔍 **Intereses:** Optimización de rendimiento frontend, bases de datos relacionales y herramientas modernas de automatización.
+- 🔍 **Intereses:** Frontend, backend, bases de datos relacionales y herramientas modernas de automatización.
 - 🌐 **Portafolio Oficial:** [carlosrodriguezcebador.com](https://www.carlosrodriguezcebador.com) <!-- -->
 
 ---
